@@ -1,0 +1,10 @@
+{
+  // editor
+  "editor.fontFamily": "'Fira Code', Consolas, 'Courier New', monospace",
+  "editor.fontLigatures": true,
+  "editor.rulers": [80, 120],
+  "editor.formatOnSave": true,
+
+  // files
+  "files.autoSave": "off"
+}
